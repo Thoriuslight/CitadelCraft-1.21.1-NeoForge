@@ -14,15 +14,14 @@ import java.util.function.Supplier;
 public class ModCreativeModeTabs {
     public static final DeferredRegister<CreativeModeTab> CREATIVE_MODE_TAB = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, CitadelCraft.MODID);
 
-    public static final Supplier<CreativeModeTab> COMBINE_TAB = CREATIVE_MODE_TAB.register("combine_tab",
+    public static final Supplier<CreativeModeTab> CITADEL_CRAFT = CREATIVE_MODE_TAB.register("combine_tab",
             () -> CreativeModeTab.builder()
-                    .icon(() -> new ItemStack(ModBlocks.COMBINE_TILE.asItem()))
+                    .icon(() -> new ItemStack(ModBlocks.GRAVEL_SLAB.asItem()))
                     .title(Component.translatable("creativetab.citadelcraft.combine"))
                     .displayItems((itemDisplayParameters, output) -> {
-                        output.accept(ModItems.DARK_ENERGY_VIAL);
-                        output.accept(ModItems.DARK_METAL_INGOT);
-                        output.accept(ModBlocks.COMBINE_TILE);
-                        output.accept(ModBlocks.COMBINE_WALL);
+                        output.accept(ModBlocks.GRAVEL_SLAB);
+                        output.accept(ModBlocks.SAND_SHOT);
+                        output.accept(ModBlocks.FRAGMENTATION_SHELL);
                     }).build());
 
     public static void register(IEventBus eventBus) {

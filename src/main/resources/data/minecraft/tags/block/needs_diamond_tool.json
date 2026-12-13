@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "citadelcraft:combine_wall",
+    "citadelcraft:combine_tile"
+  ]
+}

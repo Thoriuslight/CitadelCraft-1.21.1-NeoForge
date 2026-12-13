@@ -1,9 +1,7 @@
 {
-  "item.citadelcraft.dark_metal_ingot": "Dark Metal Ingot",
-  "item.citadelcraft.dark_energy_vital": "Energy Vial",
+  "block.citadelcraft.gravel_slab": "Gravel Slab",
+  "block.citadelcraft.sand_shot": "Sand Shot",
+  "block.citadelcraft.frag_shell": "Fragmentation Shell",
 
-  "block.citadelcraft.combine_tile": "Combine Tile",
-  "block.citadelcraft.combine_wall": "Combine Wall",
-
-  "creativetab.citadelcraft.combine": "Combine"
+  "creativetab.citadelcraft.combine": "Thoradditions"
 }
