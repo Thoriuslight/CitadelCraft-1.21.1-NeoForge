@@ -1,9 +1,9 @@
 {
   "parent": "createbigcannons:block/projectile_block",
   "textures": {
-    "bottom": "citadelcraft:block/standard_bottom",
-    "particle": "citadelcraft:block/sand_shot_top",
-    "side": "citadelcraft:block/sand_shot",
-    "top": "citadelcraft:block/sand_shot_top"
+    "bottom": "citadelcraft:block/frag_shell_bottom",
+    "particle": "citadelcraft:block/frag_shell_top",
+    "side": "citadelcraft:block/frag_shell",
+    "top": "citadelcraft:block/frag_shell_top"
   }
 }

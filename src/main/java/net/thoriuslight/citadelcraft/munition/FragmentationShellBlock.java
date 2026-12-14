@@ -7,14 +7,17 @@ import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.thoriuslight.citadelcraft.block.entity.ModBlockEntities;
 import net.thoriuslight.citadelcraft.entity.ModEntities;
+import rbasamoyai.createbigcannons.index.CBCMunitionPropertiesHandlers;
 import rbasamoyai.createbigcannons.munitions.big_cannon.FuzedBlockEntity;
 import rbasamoyai.createbigcannons.munitions.big_cannon.ProjectileBlock;
+import rbasamoyai.createbigcannons.munitions.big_cannon.SimpleShellBlock;
+import rbasamoyai.createbigcannons.munitions.big_cannon.config.BigCannonCommonShellProperties;
 import rbasamoyai.createbigcannons.munitions.big_cannon.he_shell.HEShellBlock;
 import rbasamoyai.createbigcannons.munitions.big_cannon.he_shell.HEShellProjectile;
 
 import java.util.function.Supplier;
 
-public class FragmentationShellBlock extends HEShellBlock {
+public class FragmentationShellBlock extends SimpleShellBlock<FragmentationShellProjectile> {
     private static final MapCodec<ProjectileBlock> CODEC = simpleCodec(FragmentationShellBlock::new);
    // private final Supplier<EntityType<? extends FragmentationShellProjectile>> entityTypeSupplier;
 
@@ -22,10 +25,9 @@ public class FragmentationShellBlock extends HEShellBlock {
         super(properties);
     }
 
-    //public FragmentationShellBlock(BlockBehaviour.Properties p, Supplier<EntityType<? extends FragmentationShellProjectile>> entityType) {
-    //    super(p);
-     //   this.entityTypeSupplier = entityType;
-    //}
+    public boolean isBaseFuze() {
+        return ((BigCannonCommonShellProperties) CBCMunitionPropertiesHandlers.COMMON_SHELL_BIG_CANNON_PROJECTILE.getPropertiesOf(this.getAssociatedEntityType())).fuze().baseFuze();
+    }
 
     protected MapCodec<? extends DirectionalBlock> codec() {
         return CODEC;

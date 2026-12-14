@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+    "category": "misc",
+    "ingredients": [
+      {
+        "item": "createbigcannons:mortar_stone"
+      },
+      {
+        "item": "minecraft:sand"
+      },
+      {
+        "item": "minecraft:gravel"
+      },
+      {
+        "item": "minecraft:gunpowder"
+      }
+    ],
+    "result": {
+      "count": 1,
+      "id": "citadelcraft:sand_shot"
+    }
+}

@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
+    "citadelcraft:sand_shot",
     "citadelcraft:frag_shell"
   ]
 }
