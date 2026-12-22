@@ -2,6 +2,16 @@
   "block.citadelcraft.gravel_slab": "Gravel Slab",
   "block.citadelcraft.sand_shot": "Sand Shot",
   "block.citadelcraft.frag_shell": "Fragmentation Shell",
+  "block.citadelcraft.charged_mana_bomb": "Nilendil Bomb",
+  "block.citadelcraft.charged_mana_shell": "Nilendil Shell",
+  "block.citadelcraft.refrigator": "RefrigaThor™",
+
+  "item.citadelcraft.enchanted_silver_dust": "Enchanted Silver Dust",
+  "item.citadelcraft.stabilised_silver_dust": "Unstable Nilendil Dust",
+
+  "fluid.citadelcraft.liquid_air": "Liquid Air",
+  "fluid.citadelcraft.nitrogen": "Nitrogen",
+  "fluid.citadelcraft.oxygen": "Oxygen",
 
   "creativetab.citadelcraft.combine": "Thoradditions"
 }

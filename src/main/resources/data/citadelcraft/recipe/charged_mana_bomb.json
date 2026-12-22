@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "tag": "c:ingots/bronze"
+    },
+    "D": {
+      "item": "citadelcraft:stabilised_silver_dust"
+    },
+    "P": {
+      "item": "createbigcannons:nitropowder"
+    }
+  },
+  "pattern": [
+    "BDB",
+    "DPD",
+    "BDB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "citadelcraft:charged_mana_bomb"
+  }
+}

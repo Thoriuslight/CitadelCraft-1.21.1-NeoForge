@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "citadelcraft:block/refrigator",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "citadelcraft:block/refrigator"
+
+    },
+    "facing=south": {
+      "model": "citadelcraft:block/refrigator",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "citadelcraft:block/refrigator",
+      "y": 270
+    }
+  }
+}

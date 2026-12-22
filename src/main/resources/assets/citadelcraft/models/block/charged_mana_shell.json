@@ -1,0 +1,9 @@
+{
+  "parent": "createbigcannons:block/projectile_block",
+  "textures": {
+    "bottom": "citadelcraft:block/charged_mana_shell_bottom",
+    "particle": "citadelcraft:block/charged_mana_shell_top",
+    "side": "citadelcraft:block/charged_mana_shell",
+    "top": "citadelcraft:block/charged_mana_shell_top"
+  }
+}

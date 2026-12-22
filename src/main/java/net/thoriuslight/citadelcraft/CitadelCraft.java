@@ -2,12 +2,15 @@ package net.thoriuslight.citadelcraft;
 
 import com.simibubi.create.foundation.data.CreateRegistrate;
 import net.minecraft.client.renderer.entity.EntityRenderers;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.world.item.CreativeModeTab;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
 import net.thoriuslight.citadelcraft.block.ModBlocks;
 import net.thoriuslight.citadelcraft.block.entity.ModBlockEntities;
 import net.thoriuslight.citadelcraft.entity.ModEntities;
+import net.thoriuslight.citadelcraft.fluid.ModFluids;
 import net.thoriuslight.citadelcraft.item.ModCreativeModeTabs;
 import net.thoriuslight.citadelcraft.item.ModItems;
 import org.slf4j.Logger;
@@ -33,13 +36,15 @@ public class CitadelCraft {
     public CitadelCraft(IEventBus modEventBus, ModContainer modContainer) {
         // Register ourselves for server and other game events we are interested in.
         NeoForge.EVENT_BUS.register(this);
-
+        REGISTRATE.defaultCreativeTab((ResourceKey<CreativeModeTab>) null);
+        REGISTRATE.registerEventListeners(modEventBus);
         ModCreativeModeTabs.register(modEventBus);
 
         ModItems.register(modEventBus);
         ModBlocks.register(modEventBus);
         ModEntities.register(modEventBus);
         ModBlockEntities.register(modEventBus);
+        ModFluids.register();
 
         // Register our mod's ModConfigSpec so that FML can create and load the config file for us
         modContainer.registerConfig(ModConfig.Type.COMMON, Config.SPEC);
@@ -61,6 +66,9 @@ public class CitadelCraft {
         public static void onClientSetup(FMLClientSetupEvent event){
             EntityRenderers.register(ModEntities.SAND_SHOT.get(), BigCannonProjectileRenderer::new);
             EntityRenderers.register(ModEntities.FRAG_SHELL.get(), BigCannonProjectileRenderer::new);
+            EntityRenderers.register(ModEntities.CHARGED_MANA_SHELL.get(), BigCannonProjectileRenderer::new);
         }
     }
+
+
 }

@@ -1,0 +1,51 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": true,
+  "category": "misc",
+  "key": {
+    "E": {
+      "tag": "c:plates/electrum"
+    },
+    "F": {
+      "item": "create:fluid_tank"
+    },
+    "S": {
+      "tag": "c:ingots/steel"
+    },
+    "A": {
+      "item": "create:shaft"
+    },
+    "P": {
+      "item": "create:fluid_pipe"
+    },
+    "M": {
+      "item": "create:mechanical_pump"
+    },
+    "T": {
+      "item": "create:precision_mechanism"
+    },
+    "C": {
+      "item": "create:copper_casing"
+    },
+    "V": {
+      "item": "create:fluid_valve"
+    },
+    "O": {
+      "item": "create:sturdy_sheet"
+    },
+    "R": {
+      "item": "create:propeller"
+    }
+  },
+  "pattern": [
+    " EFE ",
+    "SPCPS",
+    "AMTVO",
+    "SPCPS",
+    " ERE "
+  ],
+  "result": {
+    "count": 1,
+    "id": "citadelcraft:refrigator"
+  }
+}

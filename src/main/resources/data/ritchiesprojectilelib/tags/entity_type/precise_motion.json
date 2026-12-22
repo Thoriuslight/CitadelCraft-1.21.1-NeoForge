@@ -2,6 +2,7 @@
   "replace": false,
   "values": [
     "citadelcraft:sand_shot",
-    "citadelcraft:frag_shell"
+    "citadelcraft:frag_shell",
+    "citadelcraft:charged_mana_shell"
   ]
 }

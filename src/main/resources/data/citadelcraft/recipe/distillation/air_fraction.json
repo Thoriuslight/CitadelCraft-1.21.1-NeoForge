@@ -1,0 +1,22 @@
+{
+  "type": "createdieselgenerators:distillation",
+  "ingredients": [
+    {
+      "type": "fluid_stack",
+      "fluid": "citadelcraft:liquid_air",
+      "amount": 100
+    }
+  ],
+  "heat_requirement": "heated",
+  "processing_time": 60,
+  "results": [
+    {
+      "id": "mekanism:oxygen",
+      "amount": 20
+    },
+    {
+      "id": "citadelcraft:nitrogen",
+      "amount": 78
+    }
+  ]
+}

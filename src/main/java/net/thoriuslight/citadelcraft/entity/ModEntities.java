@@ -6,6 +6,7 @@ import net.minecraft.world.entity.MobCategory;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import net.thoriuslight.citadelcraft.CitadelCraft;
+import net.thoriuslight.citadelcraft.munition.ChargedManaProjectile;
 import net.thoriuslight.citadelcraft.munition.FragmentationShellProjectile;
 import net.thoriuslight.citadelcraft.munition.SandShotProjectile;
 import rbasamoyai.createbigcannons.index.CBCMunitionPropertiesHandlers;
@@ -28,11 +29,19 @@ public class ModEntities {
                     .sized(0.8f, 0.8f).fireImmune().clientTrackingRange(16)
                     .build("frag_shell"));
 
+    public static final Supplier<EntityType<ChargedManaProjectile>> CHARGED_MANA_SHELL = ENTITY_TYPES.register("charged_mana_shell",
+            () -> EntityType.Builder.of(ChargedManaProjectile::new, MobCategory.MISC)
+                    .sized(0.8f, 0.8f).fireImmune().clientTrackingRange(16)
+                    .build("charged_mana_shell"));
+
+   // public static final Supplier<EntityType<PrimedManaBomb>> PRIMED_MANA_BOMB;
+
     public static void register(IEventBus eventBus) {
         ENTITY_TYPES.register(eventBus);
     }
     public static void registerHandlers() {
         MunitionPropertiesHandler.registerProjectileHandler((EntityType)ModEntities.SAND_SHOT.get(), CBCMunitionPropertiesHandlers.MORTAR_STONE);
         MunitionPropertiesHandler.registerProjectileHandler((EntityType)ModEntities.FRAG_SHELL.get(), CBCMunitionPropertiesHandlers.COMMON_SHELL_BIG_CANNON_PROJECTILE);
+        MunitionPropertiesHandler.registerProjectileHandler((EntityType)ModEntities.CHARGED_MANA_SHELL.get(), CBCMunitionPropertiesHandlers.COMMON_SHELL_BIG_CANNON_PROJECTILE);
     }
 }

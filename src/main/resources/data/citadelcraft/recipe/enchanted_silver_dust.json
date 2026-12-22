@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": {
+      "tag": "c:dusts/silver"
+    },
+    "M": {
+      "item": "botania:mana_powder"
+    }
+  },
+  "pattern": [
+    "MMM",
+    "MDM",
+    "MMM"
+  ],
+  "result": {
+    "count": 4,
+    "id": "citadelcraft:enchanted_silver_dust"
+  }
+}

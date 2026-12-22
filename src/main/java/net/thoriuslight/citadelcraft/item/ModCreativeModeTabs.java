@@ -16,12 +16,17 @@ public class ModCreativeModeTabs {
 
     public static final Supplier<CreativeModeTab> CITADEL_CRAFT = CREATIVE_MODE_TAB.register("combine_tab",
             () -> CreativeModeTab.builder()
-                    .icon(() -> new ItemStack(ModBlocks.GRAVEL_SLAB.asItem()))
+                    .icon(() -> new ItemStack(ModBlocks.FRAGMENTATION_SHELL.asItem()))
                     .title(Component.translatable("creativetab.citadelcraft.combine"))
                     .displayItems((itemDisplayParameters, output) -> {
                         output.accept(ModBlocks.GRAVEL_SLAB);
                         output.accept(ModBlocks.SAND_SHOT);
                         output.accept(ModBlocks.FRAGMENTATION_SHELL);
+                        output.accept(ModBlocks.CHARGED_MANA_BOMB);
+                        output.accept(ModBlocks.CHARGED_MANA_SHELL);
+                        output.accept(ModBlocks.REFRIGATOR.asItem());
+                        output.accept(ModItems.ENCHANTED_SILVER_DUST);
+                        output.accept(ModItems.STABILISED_SILVER_DUST);
                     }).build());
 
     public static void register(IEventBus eventBus) {

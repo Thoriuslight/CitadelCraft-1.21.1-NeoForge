@@ -1,0 +1,29 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": true,
+  "category": "misc",
+  "key": {
+    "S": {
+      "tag": "c:ingots/steel"
+    },
+    "A": {
+      "item": "mekanism:alloy_infused"
+    },
+    "C": {
+      "item": "citadelcraft:charged_mana_bomb"
+    },
+    "E": {
+      "item": "minecraft:smooth_stone_slab"
+    }
+  },
+  "pattern": [
+    " S ",
+    "SAS",
+    "SCS",
+    " E "
+  ],
+  "result": {
+    "count": 1,
+    "id": "citadelcraft:charged_mana_shell"
+  }
+}

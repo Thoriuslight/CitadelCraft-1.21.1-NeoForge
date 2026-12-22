@@ -1,0 +1,19 @@
+{
+  "credit": "Made with Blockbench",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "fan_blades": "citadelcraft:block/mini_fan"
+  },
+  "elements": [
+    {
+      "name": "Fan",
+      "from": [1, 1, 4],
+      "to": [15, 15, 12],
+      "neoforge_data": {"calculate_normals": true},
+      "rotation": {"angle": 22.5, "axis": "z", "origin": [8, 8, 8]},
+      "faces": {
+        "north": {"uv": [1, 1, 15, 15], "texture": "#fan_blades"}
+      }
+    }
+  ]
+}

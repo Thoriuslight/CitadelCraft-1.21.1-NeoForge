@@ -1,0 +1,15 @@
+{
+  "type": "createaddition:charging",
+  "energy": 100000,
+  "ingredients": [
+    {
+      "item": "citadelcraft:enchanted_silver_dust"
+    }
+  ],
+  "max_charge_rate": 360,
+  "results": [
+    {
+      "id": "citadelcraft:stabilised_silver_dust"
+    }
+  ]
+}
