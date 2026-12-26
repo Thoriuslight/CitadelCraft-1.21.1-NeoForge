@@ -34,7 +34,10 @@ public class ModEntities {
                     .sized(0.8f, 0.8f).fireImmune().clientTrackingRange(16)
                     .build("charged_mana_shell"));
 
-   // public static final Supplier<EntityType<PrimedManaBomb>> PRIMED_MANA_BOMB;
+/*    public static final Supplier<EntityType<PrimedChargedManaBomb>> PRIMED_MANA_BOMB = ENTITY_TYPES.register("primed_mana_bomb",
+            () -> EntityType.Builder.<PrimedChargedManaBomb>of(PrimedChargedManaBomb::new, MobCategory.MISC)
+                    .fireImmune().sized(0.98F, 0.98F).eyeHeight(0.15F).clientTrackingRange(10).updateInterval(10)
+            .build("primed_mana_shell"));*/
 
     public static void register(IEventBus eventBus) {
         ENTITY_TYPES.register(eventBus);

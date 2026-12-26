@@ -52,9 +52,6 @@ public class ModBlocks {
 
     public static final PartialModel MINI_FAN = block("mini_fan");
 
-    //public static final DeferredBlock<Block> REFRIGATOR = registerBlock("refrigator",
-    //        ()-> new RefrigatorBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK)));
-
     public static final BlockEntry<RefrigatorBlock> REFRIGATOR =
             REGISTRATE.block("refrigator", RefrigatorBlock::new)
                     .initialProperties(SharedProperties::copperMetal)

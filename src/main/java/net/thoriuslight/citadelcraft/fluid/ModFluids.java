@@ -41,10 +41,6 @@ public class ModFluids {
                     ResourceLocation.fromNamespaceAndPath(CitadelCraft.MODID,"block/fluid/nitrogen"),
                     ResourceLocation.fromNamespaceAndPath(CitadelCraft.MODID,"block/fluid/nitrogen"))
             .register();
-    public static final FluidEntry<VirtualFluid> OXYGEN = REGISTRATE.virtualFluid("oxygen",
-                    ResourceLocation.fromNamespaceAndPath(CitadelCraft.MODID,"block/fluid/oxygen"),
-                    ResourceLocation.fromNamespaceAndPath(CitadelCraft.MODID,"block/fluid/oxygen"))
-            .register();
 
     private static final DispenseItemBehavior DEFAULT = new DefaultDispenseItemBehavior();
     private static final DispenseItemBehavior DISPENSE_FLUID = new DefaultDispenseItemBehavior(){

@@ -2,7 +2,10 @@ package net.thoriuslight.citadelcraft;
 
 import com.simibubi.create.foundation.data.CreateRegistrate;
 import net.minecraft.client.renderer.entity.EntityRenderers;
+import net.minecraft.client.renderer.entity.FallingBlockRenderer;
+import net.minecraft.client.renderer.entity.TntRenderer;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.world.entity.item.PrimedTnt;
 import net.minecraft.world.item.CreativeModeTab;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.fml.common.EventBusSubscriber;
@@ -67,6 +70,8 @@ public class CitadelCraft {
             EntityRenderers.register(ModEntities.SAND_SHOT.get(), BigCannonProjectileRenderer::new);
             EntityRenderers.register(ModEntities.FRAG_SHELL.get(), BigCannonProjectileRenderer::new);
             EntityRenderers.register(ModEntities.CHARGED_MANA_SHELL.get(), BigCannonProjectileRenderer::new);
+
+           // EntityRenderers.register(ModEntities.PRIMED_MANA_BOMB.get(), TntRenderer::new);
         }
     }
 
