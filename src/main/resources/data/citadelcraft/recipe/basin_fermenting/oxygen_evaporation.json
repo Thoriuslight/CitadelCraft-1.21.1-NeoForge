@@ -1,0 +1,18 @@
+{
+  "type": "createdieselgenerators:basin_fermenting",
+  "ingredients": [
+    {
+      "type": "fluid_stack",
+      "fluid": "mekanism:oxygen",
+      "amount": 250
+    }
+  ],
+  "heat_requirement": "heated",
+  "processing_time": 100,
+  "results": [
+    {
+      "id": "citadelcraft:oxygen",
+      "amount": 1000
+    }
+  ]
+}

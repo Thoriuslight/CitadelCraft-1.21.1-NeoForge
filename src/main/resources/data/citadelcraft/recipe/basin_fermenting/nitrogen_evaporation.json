@@ -1,0 +1,18 @@
+{
+  "type": "createdieselgenerators:basin_fermenting",
+  "ingredients": [
+    {
+      "type": "fluid_stack",
+      "fluid": "citadelcraft:liquid_nitrogen",
+      "amount": 250
+    }
+  ],
+  "heat_requirement": "heated",
+  "processing_time": 100,
+  "results": [
+    {
+      "id": "citadelcraft:nitrogen",
+      "amount": 1000
+    }
+  ]
+}

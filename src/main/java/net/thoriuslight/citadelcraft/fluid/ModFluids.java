@@ -36,10 +36,34 @@ public class ModFluids {
             .onRegister(ModFluids::registerFluidDispenseBehavior)
             .build()
             .register();
+    public static final FluidEntry<BaseFlowingFluid.Flowing> LIQUID_NITROGEN = REGISTRATE.fluid("liquid_nitrogen",
+                    ResourceLocation.fromNamespaceAndPath(CitadelCraft.MODID,"block/fluid/liquid_nitrogen"),
+                    ResourceLocation.fromNamespaceAndPath(CitadelCraft.MODID,"block/fluid/liquid_nitrogen_flow"))
+            .properties(b -> b.viscosity(500)
+                    .density(870))
+            .fluidProperties(p -> p.levelDecreasePerBlock(1)
+                    .tickRate(25)
+                    .slopeFindDistance(3)
+                    .explosionResistance(1f))
+            .source(BaseFlowingFluid.Source::new)
+            .block()
+            .build()
+            .bucket()
+            .onRegister(ModFluids::registerFluidDispenseBehavior)
+            .build()
+            .register();
 
     public static final FluidEntry<VirtualFluid> NITROGEN = REGISTRATE.virtualFluid("nitrogen",
                     ResourceLocation.fromNamespaceAndPath(CitadelCraft.MODID,"block/fluid/nitrogen"),
                     ResourceLocation.fromNamespaceAndPath(CitadelCraft.MODID,"block/fluid/nitrogen"))
+            .register();
+    public static final FluidEntry<VirtualFluid> COMPORESSED_AIR = REGISTRATE.virtualFluid("compressed_air",
+                    ResourceLocation.fromNamespaceAndPath(CitadelCraft.MODID,"block/fluid/compressed_air"),
+                    ResourceLocation.fromNamespaceAndPath(CitadelCraft.MODID,"block/fluid/compressed_air"))
+            .register();
+    public static final FluidEntry<VirtualFluid> OXYGEN = REGISTRATE.virtualFluid("oxygen",
+                    ResourceLocation.fromNamespaceAndPath(CitadelCraft.MODID,"block/fluid/oxygen"),
+                    ResourceLocation.fromNamespaceAndPath(CitadelCraft.MODID,"block/fluid/oxygen"))
             .register();
 
     private static final DispenseItemBehavior DEFAULT = new DefaultDispenseItemBehavior();

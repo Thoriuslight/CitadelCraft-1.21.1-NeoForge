@@ -5,6 +5,7 @@ import net.minecraft.client.renderer.entity.EntityRenderers;
 import net.minecraft.client.renderer.entity.FallingBlockRenderer;
 import net.minecraft.client.renderer.entity.TntRenderer;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.item.PrimedTnt;
 import net.minecraft.world.item.CreativeModeTab;
 import net.neoforged.api.distmarker.Dist;
@@ -48,6 +49,7 @@ public class CitadelCraft {
         ModEntities.register(modEventBus);
         ModBlockEntities.register(modEventBus);
         ModFluids.register();
+        ModRecipes.register(modEventBus);
 
         // Register our mod's ModConfigSpec so that FML can create and load the config file for us
         modContainer.registerConfig(ModConfig.Type.COMMON, Config.SPEC);
@@ -74,6 +76,7 @@ public class CitadelCraft {
            // EntityRenderers.register(ModEntities.PRIMED_MANA_BOMB.get(), TntRenderer::new);
         }
     }
-
-
+    public static ResourceLocation rl(String path) {
+        return ResourceLocation.fromNamespaceAndPath(MODID, path);
+    }
 }
